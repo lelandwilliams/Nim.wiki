@@ -2,7 +2,7 @@
 I chose Python3 because 
 * Most Computer Science undergrads at UMN learn it, so in the near term, future students of Mike Weimerskirch are likely to be familiar with it and thus can adapt, extend the program further.
 * Many departments at UMN use Python, including the Math department (many grad students and professors are contributing to Project Sage)
-* It is easy to obtain, and doesn't require compilation. (Prof Weimerskirch hasn't had much experience handling such things)
+* It is easy to obtain, and doesn't require compilation, so it's one less hassle for Game Theorists who may not have a computer science background.
 
 ### Program Challenges
 * Naming functions and variables was hard. I haven't had many classes that involved n-dimensional lattices, so describing what I was doing was hard. For example, I regretted naming the class variable 'rectangle,' but I couldn't think of a more concise way to say 'boundary of the region that has already been explored for peridocity'
