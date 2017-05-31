@@ -1,7 +1,7 @@
 ### Language
 I chose Python3 because 
-* Most Computer Science undergrads at UMN learn it, so future students of Mike Weimerskirch can extend it
-* Many departments at UMN use Python, including the Math department
+* Most Computer Science undergrads at UMN learn it, so in the near term, future students of Mike Weimerskirch are likely to be familiar with it and thus can adapt, extend the program further.
+* Many departments at UMN use Python, including the Math department (many grad students and professors are contributing to Project Sage)
 * It is easy to obtain, and doesn't require compilation. (Prof Weimerskirch hasn't had much experience handling such things)
 
 ### Program Challenges
@@ -16,4 +16,4 @@ Hence it was better to simple maintain a dictionary, the position as the key, an
 
 Of course, the positions are notated as vectors, so I used Python's tuple for them since Python requires that dictionary keys be immutable, and tuples, unlike lists in Python, are immutable.  
 
-The reader may have noted that the first position of every list reads 'None'
+The reader may have noted that the first position of every list reads 'None.' After several weeks of discussions that followed the following template: "The nth dimension, which is in the n-1th position of the tuple," it was decided that it was just easier to stick 'None' which is Python's version of nil or null into the first position. As Carl Sturtevant said in his Algorithms lectures: memory is relatively cheap these days.
