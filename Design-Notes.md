@@ -5,7 +5,7 @@ I chose Python3 because
 * It is easy to obtain, and doesn't require compilation, so it's one less hassle for Game Theorists who may not have a computer science background.
 
 ### Program Challenges
-Naming functions and variables was hard. I haven't had many classes that involved n-dimensional lattices, so describing what I was doing was hard. For example, I regretted naming the class variable 'rectangle,' but I couldn't think of a more concise way to say 'boundary of the region that has already been explored for peridocity'
+Naming functions and variables was hard. I haven't had many classes that involved n-dimensional lattices, so describing what I was doing was hard. For example, I regretted naming the class variable 'rectangle,' but I couldn't think of a more concise way to say 'boundary of the region that has already been explored for periodicity'
 
 ### Data Structures
 For the 'outcomes,' the container that stores which positions are P-positions or N-Positions,  I chose a dictionary, since a multidimensional array (lists of lists) has the following disadvantages: 
@@ -17,3 +17,7 @@ Hence it was better to simple maintain a dictionary, the position as the key, an
 Of course, the positions are notated as vectors, so I used Python's tuple for them since Python requires that dictionary keys be immutable, and tuples, unlike lists in Python, are immutable.  
 
 The reader may have noted that the first position of every list reads 'None.' After several weeks of discussions that followed the following template: "The nth dimension, which is in the n-1th position of the tuple," it was decided that it was just easier to stick 'None' which is Python's version of nil or null into the first position. As Carl Sturtevant said in his Algorithms lectures: memory is relatively cheap these days.
+
+### Iteration
+A element in this program is the iterator incrementTupleWithCarry. Since the program needs to be able to handle an abitrary number of dimensions, a way to iterate through the lattice was required. Simply using nested for-loops wasn't an option, since the comparisons require varying numbers of dimensions. Thus the use of the increment function. It works similar to Programming I exercises in implementing aritmatic carry operations: increment the dimension, if it is equal to the boundary of the region in that dimensions, set it to zero and increment the next higher dimensions.  
+This function, then, takes in a tuple and the dimension to increment (defaulting to the first) and returns an incremented tuple. It also has a side-effect: it sets the class variable with the last incremented dimension. This provides the various comparison functions a termination condition: if you are examining a three dimensional subregion, stop when the fourth dimension is carried into.
